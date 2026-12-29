@@ -10,7 +10,6 @@
   <a href="https://portfolio-kaushal-topaz.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/Kaushaldangodra0219"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:kaushaldangodra@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=kaushal0219&style=for-the-badge&color=00c6ff" alt="Profile views" />
 </p>
 
 ---
@@ -49,12 +48,9 @@ $ ps aux | grep kaushal
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🌾 **AgriIntelli** | Smart agriculture app with AR crop visualization | Flutter, FastAPI, PostgreSQL, Docker |
-| 🚦 **TrafficIntelli** 🏆 | Adaptive IoE traffic system with emergency priority (Colloquium 2026 winner) | Arduino, ESP8266, FastAPI, PostgreSQL |
-| 🛣️ **SafeStreets** | Road risk prediction, 85.3% accuracy | Random Forest, Flask, Leaflet.js |
-| 📑 **TenderVista** | Tender management with deadline-controlled submissions | Flask, SQLite |
+<p align="center">
+  <img src="./projects.svg" width="100%" alt="AgriIntelli, TrafficIntelli (Colloquium 2026 winner), SafeStreets and TenderVista" />
+</p>
 
 ## 💻 Tech Stack
 
@@ -71,25 +67,6 @@ $ ps aux | grep kaushal
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva" />
-</p>
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kaushal1902&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaushal1902&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kaushal1902&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaushal1902&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kaushal1902/kaushal1902/output/github-snake-dark.svg" width="100%" alt="Snake eating contributions" />
 </p>
 
 ## ✍️ Random Dev Quote
