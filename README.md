@@ -76,20 +76,20 @@ $ ps aux | grep kaushal
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kaushal0219&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kaushal1902&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaushal0219&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kaushal0219&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=kaushal1902&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaushal0219&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaushal1902&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
 </p>
 
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaushal0219/kaushal0219/output/github-snake-dark.svg" width="100%" alt="Snake eating contributions" />
+  <img src="https://raw.githubusercontent.com/kaushal1902/kaushal1902/output/github-snake-dark.svg" width="100%" alt="Snake eating contributions" />
 </p>
 
 ## ✍️ Random Dev Quote
